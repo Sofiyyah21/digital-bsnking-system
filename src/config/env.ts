@@ -1,0 +1,11 @@
+import dotenv from "dotenv";
+
+dotenv.config();
+
+export const env = {
+  port: process.env.PORT,
+  mongoUri: process.env.MONGO_URI!,
+  jwtSecret: process.env.JWT_SECRET!,
+  nibssBaseUrl: process.env.NIBSS_BASE_URL!,
+  nibssApiKey: process.env.NIBSS_API_KEY!,
+};
